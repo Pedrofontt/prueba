@@ -1,0 +1,25 @@
+﻿@model prueba.Models.Categoria
+
+<h2>Nueva Categoría</h2>
+
+<form method="post">
+    <div class="form-group">
+        <label>Nombre</label>
+        <input asp-for="Nombre" class="form-control" />
+    </div>
+
+    <div class="form-group">
+        <label>Categoría Padre (opcional)</label>
+        <select asp-for="ParentId" class="form-control">
+            <option value="">(Ninguna)</option>
+            @foreach (var c in ViewBag.CategoriasPadre)
+            {
+                <option value="@c.Id">@c.Nombre</option>
+            }
+        </select>
+    </div>
+
+    <button class="btn btn-success">Guardar</button>
+</form>
+
+<a href="/Categorias">Volver</a>

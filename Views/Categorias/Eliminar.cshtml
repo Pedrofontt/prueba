@@ -1,0 +1,15 @@
+﻿@model prueba.Models.Categoria
+
+<h2>Eliminar Categoría</h2>
+
+<p>¿Desea eliminar la categoría <strong>@Model.Nombre</strong>?</p>
+
+@if (Model.Subcategorias.Any())
+{
+    <p>⚠ Esta categoría tiene subcategorías que también serán eliminadas.</p>
+}
+
+<form method="post">
+    <button class="btn btn-danger">Eliminar</button>
+    <a class="btn btn-secondary" href="/Categorias">Cancelar</a>
+</form>

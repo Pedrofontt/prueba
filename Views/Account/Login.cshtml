@@ -1,0 +1,67 @@
+﻿@model prueba.Models.Account.LoginViewModel
+
+@{
+    ViewData["Title"] = "Iniciar Sesión";
+}
+
+<div class="row justify-content-center mt-5">
+    <div class="col-md-5">
+
+        <div class="card shadow-lg">
+            <div class="card-body">
+
+                <h3 class="text-center mb-4">🔐 Iniciar Sesión</h3>
+
+                <form asp-action="Login" method="post">
+
+                    <div class="mb-3">
+                        <label class="form-label">Correo</label>
+                        <input asp-for="Email" class="form-control" placeholder="tu_correo@example.com" />
+                        <span asp-validation-for="Email" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Contraseña</label>
+                        <input asp-for="Password" type="password" class="form-control" placeholder="********" />
+                        <span asp-validation-for="Password" class="text-danger"></span>
+                    </div>
+
+                    <div class="form-check mb-3">
+                        <input asp-for="RememberMe" class="form-check-input" />
+                        <label class="form-check-label">Recordarme</label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100 mb-3">
+                        Ingresar
+                    </button>
+                </form>
+
+                <hr />
+
+                <!-- CONTINUAR COMO INVITADO -->
+                <a asp-controller="Home" asp-action="Index"
+                   class="btn btn-outline-secondary w-100 mb-2">
+                    Continuar como Invitado
+                </a>
+
+                <div class="text-center mt-3">
+                    <p>¿No tienes cuenta?</p>
+
+                    <a asp-controller="Account" asp-action="RegisterUser" class="btn btn-success w-100 mb-2">
+                        Registrar Usuario
+                    </a>
+
+                    <a asp-controller="Account" asp-action="RegisterAdmin" class="btn btn-warning w-100">
+                        Registrar Administrador
+                    </a>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</div>
+
+@section Scripts{
+    <partial name="_ValidationScriptsPartial" />
+}

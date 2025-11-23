@@ -1,0 +1,60 @@
+﻿@model prueba.Models.Producto
+
+@{
+    ViewData["Title"] = "Editar Producto";
+}
+
+<h2 class="mb-4">Editar Producto</h2>
+
+<form asp-action="Editar" method="post" enctype="multipart/form-data" class="card p-4 shadow">
+
+    <input type="hidden" asp-for="Id" />
+
+    <div class="mb-3">
+        <label class="form-label">Nombre</label>
+        <input asp-for="Nombre" class="form-control" />
+        <span asp-validation-for="Nombre" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Descripción</label>
+        <textarea asp-for="Descripcion" class="form-control"></textarea>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Precio</label>
+        <input asp-for="Precio" class="form-control" />
+        <span asp-validation-for="Precio" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Stock</label>
+        <input asp-for="Stock" class="form-control" />
+        <span asp-validation-for="Stock" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Categoría</label>
+        <select asp-for="CategoriaId" asp-items="ViewBag.Categorias" class="form-control"></select>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Marca</label>
+        <select asp-for="MarcaId" asp-items="ViewBag.Marcas" class="form-control"></select>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Imagen actual</label><br />
+        <img src="@(string.IsNullOrEmpty(Model.Imagen) ? "/img/noimage.png" : Model.Imagen)"
+             class="img-thumbnail mb-2" width="180" />
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Cambiar imagen</label>
+        <input type="file" name="imagenFile" class="form-control" />
+    </div>
+
+    <button type="submit" class="btn btn-success">Guardar Cambios</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+
+</form>

@@ -1,0 +1,30 @@
+﻿@model prueba.Models.Categoria
+
+<h2>Editar Categoría</h2>
+
+<form method="post">
+    <input type="hidden" asp-for="Id" />
+
+    <div class="form-group">
+        <label>Nombre</label>
+        <input asp-for="Nombre" class="form-control" />
+    </div>
+
+    <div class="form-group">
+        <label>Categoría Padre</label>
+        <select asp-for="ParentId" class="form-control">
+            <option value="">(Ninguna)</option>
+            @foreach (var c in ViewBag.CategoriasPadre)
+            {
+                <option value="@c.Id" selected="@(c.Id == Model.ParentId)">
+                    @c.Nombre
+                </option>
+            }
+        </select>
+    </div>
+
+    <button class="btn btn-primary">Guardar</button>
+</form>
+
+<a href="/Categorias">Volver</a>
+

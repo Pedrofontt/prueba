@@ -1,0 +1,32 @@
+﻿@model List<prueba.Models.Categoria>
+
+<h2>Categorías</h2>
+
+<a class="btn btn-primary" href="/Categorias/Crear">Nueva Categoría</a>
+
+<hr />
+
+<ul>
+@foreach (var cat in Model)
+{
+    <li>
+        <strong>@cat.Nombre</strong>
+        <a href="/Categorias/Editar/@cat.Id">Editar</a> |
+        <a href="/Categorias/Eliminar/@cat.Id">Eliminar</a>
+
+        @if (cat.Subcategorias != null && cat.Subcategorias.Any())
+        {
+            <ul>
+                @foreach (var sub in cat.Subcategorias)
+                {
+                    <li>
+                        @sub.Nombre
+                        <a href="/Categorias/Editar/@sub.Id">Editar</a> |
+                        <a href="/Categorias/Eliminar/@sub.Id">Eliminar</a>
+                    </li>
+                }
+            </ul>
+        }
+    </li>
+}
+</ul>

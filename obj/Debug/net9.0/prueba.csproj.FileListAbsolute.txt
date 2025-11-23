@@ -1,0 +1,602 @@
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\appsettings.json
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\prueba.staticwebassets.runtime.json
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\prueba.staticwebassets.endpoints.json
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\prueba.exe
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\prueba.deps.json
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\prueba.runtimeconfig.json
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\prueba.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\prueba.pdb
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Azure.Core.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Azure.Identity.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Humanizer.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.UI.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Embedded.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Microsoft.Extensions.Identity.Core.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Microsoft.Extensions.Identity.Stores.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\System.ClientModel.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\System.Drawing.Common.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\System.Memory.Data.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\System.Security.Permissions.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\System.Windows.Extensions.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\prueba.csproj.AssemblyReference.cache
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\prueba.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\prueba.AssemblyInfoInputs.cache
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\prueba.AssemblyInfo.cs
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\prueba.csproj.CoreCompileInputs.cache
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\prueba.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\prueba.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\prueba.RazorAssemblyInfo.cache
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\prueba.RazorAssemblyInfo.cs
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\scopedcss\bundle\prueba.styles.css
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\scopedcss\projectbundle\prueba.bundle.scp.css
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\ofa40bqe71-b9sayid5wm.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\j9swiz3yzq-90yqlj465b.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\vltxs1u3vm-xtxxf3hu2r.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\14ipv7q33s-bqjiyaj88i.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\rh65p086id-c2jlpeoesf.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\eb27mqwgz2-erw9l3u2r3.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\9glsckmvxo-aexeepp0ev.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\hh8ihyobdx-d7shbmvgxk.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\bww8ud00yd-ausgxo2sd3.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\edcrak57d7-k8d9w2qqmf.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\sf8kf2lula-cosvhxvwiu.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\3tzsqhslk9-ub07r2b239.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\oxk5o6czdw-fvhpjtyr6v.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\k8b25g0zwc-b7pk76d08c.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\8axix7wldr-fsbi9cje9m.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\d5z9sfpxbi-rzd6atqjts.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\u8428c4e9i-ee0r1s7dh0.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\tg53r17ghy-dxx9fxp4il.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\nlrl0f3xs3-jd9uben2k1.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\1fc4q00scq-khv3u5hwcm.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\8xykfy6qmd-r4e9w2rdcm.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\vsrbd71spn-lcd1t2u6c8.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\cynp17w084-c2oey78nd0.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\7o8oyvng68-tdbxkamptv.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\h9vwtoirpy-j5mq2jizvt.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\o5k23vqhrk-06098lyss8.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\iznc766avz-nvvlpmu67g.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\ns4583i71s-s35ty4nyc5.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\47012z8l2l-pj5nd1wqec.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\4vzefxwp2m-46ein0sx1k.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\bh4v3mdph9-v0zj4ognzu.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\l186vlgaag-37tfw0ft22.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\rsc7qacj1u-hrwsygsryq.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\z408qb6q7a-pk9g2wxc8p.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\qfr28sqcy1-ft3s53vfgj.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\0k1i85ntyh-6cfz1n2cew.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\xa379ftczi-6pdc2jztkx.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\lr5hmrr0j7-493y06b0oq.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\ivy2s9gwh5-iovd86k7lj.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\higufxz8op-vr1egmr9el.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\s3tglgz8hr-kbrnm935zg.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\vw9sls9bhj-jj8uyg4cgr.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\ym8tkpcl2i-y7v9cxd14o.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\zzna4nrm5w-notf2xhcfb.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\igscs4x0yk-h1s4sie4z3.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\zap00c0tb5-63fj8s7r0e.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\pogzkicjpz-0j3bgjxly4.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\j3hwsq15kh-47otxtyo56.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\q3naettu8c-4v8eqarkd7.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\ldxy2n3w6q-356vix0kms.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\ypthv7q62w-83jwlth58m.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\t6e3b82hrf-mrlpezrjn3.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\uocis9wxbx-lzl9nlhx6b.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\2tikzqlmtu-ag7o75518u.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\9muusbdg0a-x0q3zqp4vz.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\tpsq5dibur-0i3buxo5is.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\t0qo7o574p-o1o13a6vjx.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\b9lhb08218-ttgo8qnofa.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\a3ygkwa5zy-2z0ns9nrw6.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\nezrqnk58p-muycvpuwrr.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\v0zgfp0y55-87fc7y1x7t.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\yfc7ypekbg-mlv21k5csn.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\kmipikm5lw-b9sayid5wm.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\zeedvbahsk-61n19gt1b8.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\5ldendw0b9-xtxxf3hu2r.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\p36q2ywifn-bqjiyaj88i.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\mcty0m3txw-c2jlpeoesf.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\vd9g9bbx22-erw9l3u2r3.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\qvazywu1d5-aexeepp0ev.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\h8ge77gmhn-d7shbmvgxk.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\t9cdtb1ncg-ausgxo2sd3.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\t32kkwsbn3-k8d9w2qqmf.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\5gj35jzge6-cosvhxvwiu.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\eht9rc8f16-ub07r2b239.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\734hzmeq7h-fvhpjtyr6v.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\8cx72e0zgb-b7pk76d08c.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\30ad80nwlc-fsbi9cje9m.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\2fexkarmyn-rzd6atqjts.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\e3wbq1dsx5-ee0r1s7dh0.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\bl4qif38dv-dxx9fxp4il.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\09ey3suz0h-jd9uben2k1.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\7dons08h9j-khv3u5hwcm.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\edwqpezrog-r4e9w2rdcm.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\nuzrvh4iec-lcd1t2u6c8.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\37tfg2ujlz-c2oey78nd0.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\hvxkc7zlqx-tdbxkamptv.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\6792wdw476-j5mq2jizvt.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\g1ea7bmieq-06098lyss8.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\lc73qyvql6-nvvlpmu67g.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\wbqc66ietf-s35ty4nyc5.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\tl545q9fpu-pj5nd1wqec.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\0jzv3vrw7j-46ein0sx1k.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\bcau1liix5-v0zj4ognzu.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\m1bopoyah2-37tfw0ft22.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\krjbu2grht-hrwsygsryq.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\1hs0vf0ixr-pk9g2wxc8p.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\me7eacgtwm-ft3s53vfgj.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\hulumvkb6y-6cfz1n2cew.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\qcmz7x4irv-6pdc2jztkx.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\36r5m9tkbx-493y06b0oq.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\56jztudf9o-iovd86k7lj.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\g1wzun36js-vr1egmr9el.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\hjf9bkoja8-kbrnm935zg.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\ps3fejhmkl-jj8uyg4cgr.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\t2v8eh2yxv-y7v9cxd14o.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\09zvfuke9y-notf2xhcfb.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\355wm5f4c1-h1s4sie4z3.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\ds0t7bbj7v-63fj8s7r0e.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\k58a3r7wor-0j3bgjxly4.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\0hznnyky9m-47otxtyo56.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\881jv9njyh-4v8eqarkd7.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\7h8fcxfknc-356vix0kms.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\mnjc4asv69-83jwlth58m.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\xri0gz2ps5-mrlpezrjn3.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\f7l76xpgbq-lzl9nlhx6b.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\0chgmtdcnm-ag7o75518u.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\hl05qe18r7-x0q3zqp4vz.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\fpxmcvznxs-0i3buxo5is.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\o7s822sf3u-o1o13a6vjx.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\x7k34i8peu-ttgo8qnofa.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\nfvo9504k8-2z0ns9nrw6.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\92nvhbsl8h-muycvpuwrr.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\ixhp7o3lai-87fc7y1x7t.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\rehzz3dv9d-mlv21k5csn.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\8uodib1twa-zmz2g2w80m.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\compressed\sgzqlg21j3-zmz2g2w80m.gz
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\prueba.csproj.Up2Date
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\prueba.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\refint\prueba.dll
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\prueba.pdb
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\prueba.genruntimeconfig.cache
+C:\Users\pedro\OneDrive\Desktop\3er cuatri 2025\Progra V\Codigo\prueba\obj\Debug\net9.0\ref\prueba.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\appsettings.Development.json
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\appsettings.json
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\prueba.staticwebassets.runtime.json
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\prueba.staticwebassets.endpoints.json
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\prueba.exe
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\prueba.deps.json
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\prueba.runtimeconfig.json
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\prueba.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\prueba.pdb
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Azure.Core.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Azure.Identity.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Humanizer.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.UI.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Embedded.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Microsoft.Extensions.Identity.Core.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Microsoft.Extensions.Identity.Stores.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\System.ClientModel.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\System.CodeDom.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\System.Drawing.Common.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\System.Memory.Data.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\System.Security.Permissions.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\System.Windows.Extensions.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Codigo Progra V\prueba\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\prueba.csproj.AssemblyReference.cache
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\prueba.GeneratedMSBuildEditorConfig.editorconfig
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\prueba.AssemblyInfoInputs.cache
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\prueba.AssemblyInfo.cs
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\prueba.csproj.CoreCompileInputs.cache
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\prueba.MvcApplicationPartsAssemblyInfo.cs
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\prueba.MvcApplicationPartsAssemblyInfo.cache
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\prueba.RazorAssemblyInfo.cache
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\prueba.RazorAssemblyInfo.cs
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\scopedcss\bundle\prueba.styles.css
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\scopedcss\projectbundle\prueba.bundle.scp.css
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\ofa40bqe71-b9sayid5wm.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\j9swiz3yzq-90yqlj465b.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\vltxs1u3vm-xtxxf3hu2r.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\14ipv7q33s-bqjiyaj88i.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\rh65p086id-c2jlpeoesf.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\eb27mqwgz2-erw9l3u2r3.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\9glsckmvxo-aexeepp0ev.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\hh8ihyobdx-d7shbmvgxk.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\bww8ud00yd-ausgxo2sd3.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\edcrak57d7-k8d9w2qqmf.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\sf8kf2lula-cosvhxvwiu.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\3tzsqhslk9-ub07r2b239.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\oxk5o6czdw-fvhpjtyr6v.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\k8b25g0zwc-b7pk76d08c.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\8axix7wldr-fsbi9cje9m.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\d5z9sfpxbi-rzd6atqjts.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\u8428c4e9i-ee0r1s7dh0.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\tg53r17ghy-dxx9fxp4il.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\nlrl0f3xs3-jd9uben2k1.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\1fc4q00scq-khv3u5hwcm.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\8xykfy6qmd-r4e9w2rdcm.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\vsrbd71spn-lcd1t2u6c8.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\cynp17w084-c2oey78nd0.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\7o8oyvng68-tdbxkamptv.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\h9vwtoirpy-j5mq2jizvt.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\o5k23vqhrk-06098lyss8.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\iznc766avz-nvvlpmu67g.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\ns4583i71s-s35ty4nyc5.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\47012z8l2l-pj5nd1wqec.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\4vzefxwp2m-46ein0sx1k.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\bh4v3mdph9-v0zj4ognzu.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\l186vlgaag-37tfw0ft22.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\rsc7qacj1u-hrwsygsryq.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\z408qb6q7a-pk9g2wxc8p.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\qfr28sqcy1-ft3s53vfgj.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\0k1i85ntyh-6cfz1n2cew.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\xa379ftczi-6pdc2jztkx.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\lr5hmrr0j7-493y06b0oq.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\ivy2s9gwh5-iovd86k7lj.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\higufxz8op-vr1egmr9el.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\s3tglgz8hr-kbrnm935zg.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\vw9sls9bhj-jj8uyg4cgr.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\ym8tkpcl2i-y7v9cxd14o.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\zzna4nrm5w-notf2xhcfb.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\igscs4x0yk-h1s4sie4z3.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\zap00c0tb5-63fj8s7r0e.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\pogzkicjpz-0j3bgjxly4.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\j3hwsq15kh-47otxtyo56.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\q3naettu8c-4v8eqarkd7.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\ldxy2n3w6q-356vix0kms.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\ypthv7q62w-83jwlth58m.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\t6e3b82hrf-mrlpezrjn3.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\uocis9wxbx-lzl9nlhx6b.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\2tikzqlmtu-ag7o75518u.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\9muusbdg0a-x0q3zqp4vz.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\tpsq5dibur-0i3buxo5is.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\t0qo7o574p-o1o13a6vjx.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\b9lhb08218-ttgo8qnofa.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\a3ygkwa5zy-2z0ns9nrw6.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\nezrqnk58p-muycvpuwrr.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\v0zgfp0y55-87fc7y1x7t.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\yfc7ypekbg-mlv21k5csn.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\kmipikm5lw-b9sayid5wm.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\zeedvbahsk-61n19gt1b8.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\5ldendw0b9-xtxxf3hu2r.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\p36q2ywifn-bqjiyaj88i.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\mcty0m3txw-c2jlpeoesf.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\vd9g9bbx22-erw9l3u2r3.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\qvazywu1d5-aexeepp0ev.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\h8ge77gmhn-d7shbmvgxk.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\t9cdtb1ncg-ausgxo2sd3.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\t32kkwsbn3-k8d9w2qqmf.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\5gj35jzge6-cosvhxvwiu.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\eht9rc8f16-ub07r2b239.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\734hzmeq7h-fvhpjtyr6v.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\8cx72e0zgb-b7pk76d08c.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\30ad80nwlc-fsbi9cje9m.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\2fexkarmyn-rzd6atqjts.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\e3wbq1dsx5-ee0r1s7dh0.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\bl4qif38dv-dxx9fxp4il.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\09ey3suz0h-jd9uben2k1.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\7dons08h9j-khv3u5hwcm.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\edwqpezrog-r4e9w2rdcm.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\nuzrvh4iec-lcd1t2u6c8.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\37tfg2ujlz-c2oey78nd0.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\hvxkc7zlqx-tdbxkamptv.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\6792wdw476-j5mq2jizvt.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\g1ea7bmieq-06098lyss8.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\lc73qyvql6-nvvlpmu67g.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\wbqc66ietf-s35ty4nyc5.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\tl545q9fpu-pj5nd1wqec.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\0jzv3vrw7j-46ein0sx1k.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\bcau1liix5-v0zj4ognzu.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\m1bopoyah2-37tfw0ft22.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\krjbu2grht-hrwsygsryq.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\1hs0vf0ixr-pk9g2wxc8p.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\me7eacgtwm-ft3s53vfgj.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\hulumvkb6y-6cfz1n2cew.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\qcmz7x4irv-6pdc2jztkx.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\36r5m9tkbx-493y06b0oq.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\56jztudf9o-iovd86k7lj.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\g1wzun36js-vr1egmr9el.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\hjf9bkoja8-kbrnm935zg.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\ps3fejhmkl-jj8uyg4cgr.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\t2v8eh2yxv-y7v9cxd14o.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\09zvfuke9y-notf2xhcfb.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\355wm5f4c1-h1s4sie4z3.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\ds0t7bbj7v-63fj8s7r0e.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\k58a3r7wor-0j3bgjxly4.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\0hznnyky9m-47otxtyo56.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\881jv9njyh-4v8eqarkd7.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\7h8fcxfknc-356vix0kms.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\mnjc4asv69-83jwlth58m.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\xri0gz2ps5-mrlpezrjn3.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\f7l76xpgbq-lzl9nlhx6b.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\0chgmtdcnm-ag7o75518u.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\hl05qe18r7-x0q3zqp4vz.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\fpxmcvznxs-0i3buxo5is.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\o7s822sf3u-o1o13a6vjx.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\x7k34i8peu-ttgo8qnofa.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\nfvo9504k8-2z0ns9nrw6.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\92nvhbsl8h-muycvpuwrr.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\ixhp7o3lai-87fc7y1x7t.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\rehzz3dv9d-mlv21k5csn.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\8uodib1twa-zmz2g2w80m.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\compressed\sgzqlg21j3-zmz2g2w80m.gz
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\staticwebassets.build.json
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\staticwebassets.development.json
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\prueba.csproj.Up2Date
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\prueba.dll
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\refint\prueba.dll
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\prueba.pdb
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\prueba.genruntimeconfig.cache
+C:\Codigo Progra V\prueba\obj\Debug\net9.0\ref\prueba.dll

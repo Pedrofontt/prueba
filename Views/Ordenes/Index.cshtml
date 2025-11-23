@@ -1,0 +1,17 @@
+﻿@model IEnumerable<prueba.Models.Pedidos.Orden>
+<h2>Órdenes</h2>
+<table class="table">
+<thead><tr><th>Id</th><th>Cliente</th><th>Fecha</th><th>Total</th><th>Estado</th><th></th></tr></thead>
+<tbody>
+@foreach(var o in Model) {
+    <tr>
+        <td>@o.Id</td>
+        <td>@o.Cliente?.NombreCompleto</td>
+        <td>@o.Fecha.ToLocalTime()</td>
+        <td>@o.Total</td>
+        <td>@o.Estado</td>
+        <td><a asp-action="Detalles" asp-route-id="@o.Id">Detalles</a></td>
+    </tr>
+}
+</tbody>
+</table>

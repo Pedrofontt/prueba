@@ -1,0 +1,63 @@
+﻿@model prueba.Models.Account.RegisterAdminViewModel
+
+@{
+    ViewData["Title"] = "Registrar Administrador";
+}
+
+<div class="row justify-content-center mt-5">
+    <div class="col-md-6">
+
+        <div class="card shadow-lg">
+            <div class="card-body">
+                <h3 class="text-center mb-4">👨‍💼 Registrar Administrador</h3>
+
+                <form asp-action="RegisterAdmin" method="post">
+
+                    <div class="mb-3">
+                        <label asp-for="FullName" class="form-label"></label>
+                        <input asp-for="FullName" class="form-control" />
+                        <span asp-validation-for="FullName" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="Email" class="form-label"></label>
+                        <input asp-for="Email" class="form-control" />
+                        <span asp-validation-for="Email" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="AdminCode" class="form-label"></label>
+                        <input asp-for="AdminCode" class="form-control" />
+                        <span asp-validation-for="AdminCode" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="Password" class="form-label"></label>
+                        <input asp-for="Password" class="form-control" />
+                        <span asp-validation-for="Password" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="ConfirmPassword" class="form-label"></label>
+                        <input asp-for="ConfirmPassword" class="form-control" />
+                        <span asp-validation-for="ConfirmPassword" class="text-danger"></span>
+                    </div>
+
+                    <button type="submit" class="btn btn-warning w-100">
+                        Crear Administrador
+                    </button>
+
+                    <div class="text-center mt-3">
+                        <a asp-action="Login">¿Ya tienes cuenta? Iniciar Sesión</a>
+                    </div>
+
+                </form>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+@section Scripts{
+    <partial name="_ValidationScriptsPartial" />
+}
